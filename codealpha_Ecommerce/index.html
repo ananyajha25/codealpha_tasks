@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CodeAlpha E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h2>CodeAlpha Store</h2>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">🛒 Cart (<span id="cart-count">0</span>)</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <h2>Best Gadgets at Affordable Prices</h2>
+        <p>Upgrade your lifestyle with premium products.</p>
+        <button>Shop Now</button>
+    </section>
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Search products..." onkeyup="searchProducts()">
+    </div>
+    <h1>Our Products</h1>
+    <div class="products"> 
+        <div class="product" id="headphone">
+        <img src="images/headphone.jpg" alt="Wireless Headphones">
+        <h2>
+            <a href="product.html?id=1">
+                Wireless Headphones
+            </a>
+        </h2>
+        <p>Price: ₹1999</p>
+        <button onclick="addToCart(1)">Add to Cart</button>
+        </div>
+        <div class="product" id="watch">
+        <img src="images/watch.jpg" alt="Smart Watch">
+        <h2>
+            <a href="product.html?id=2">
+                Smart Watch
+            </a>
+        </h2>
+        <p>Price: ₹2999</p>
+        <button onclick="addToCart(2)">Add to Cart</button>
+        </div>
+        <div class="product" id="speaker.jpg">
+        <img src="images/speaker.jpg" alt="Bluetooth Speaker">
+        <h2>
+            <a href="product.html?id=3">
+                Bluetooth Speaker
+            </a>
+        </h2>
+        <p>Price: ₹1499</p>
+        <button onclick="addToCart(3)">Add to Cart</button>
+        </div>
+        <div class="product" id="mouse.jpg">
+        <img src="images/mouse.jpg" alt="Gaming Mouse">
+        <h2>
+            <a href="product.html?id=4">
+                Gaming Mouse
+            </a>
+        </h2>
+        <p>Price: ₹899</p>
+        <button onclick="addToCart(4)">Add to Cart</button>
+        </div>
+        <div class="product" id="powerbank.jpg">
+        <img src="images/powerbank.jpg" alt="Power Bank">
+        <h2>
+            <a href="product.html?id=5">
+                Power Bank
+            </a>
+        </h2>
+        <p>Price: ₹1199</p>
+        <button onclick="addToCart(5)">Add to Cart</button>
+        </div>
+        <div class="product" id="keyboard.jpg">
+        <img src="images/keyboard.jpg" alt="USB Keyboard">
+        <h2>
+            <a href="product.html?id=6">
+                USB Keyboard
+            </a>
+        </h2>
+        <p>Price: ₹799</p>
+        <button onclick="addToCart(6)">Add to Cart</button>
+        </div>
+        <div class="product" id="earbuds.jpg">
+        <img src="images/earbuds.jpg" alt="Earbuds">
+        <h2>
+            <a href="product.html?id=7">
+                Earbuds
+            </a>
+        </h2>
+        <p>Price: ₹2499</p>
+        <button onclick="addToCart(7)">Add to Cart</button>
+        </div>
+        <div class="product" id="laptopstand.jpg">
+        <img src="images/laptopstand.jpg" alt="Laptop Stand">
+        <h2>
+            <a href="product.html?id=8">
+                Laptop Stand
+            </a>
+        </h2>
+        <p>Price: ₹699</p>
+        <button onclick="addToCart(8)">Add to Cart</button>
+        </div>
+    </div>
+    <button onclick="placeOrder()">Place Order</button>
+    <div class="cart-buttons">
+        <button onclick="clearCart()">Clear Cart</button>
+    </div>
+    <footer>
+        <p>© 2026 CodeAlpha Store | Designed by Ananya</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<head>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<div class="container">
+
+
+<h1><%= user.username %></h1>
+
+<p>Followers: <%= user.followers %></p>
+
+<h2>User Posts</h2>
+
+<% posts.forEach(post => { %>
+
+    <div class="post-card">
+
+        <p><%= post.content %></p>
+
+        <p>Likes: <%= post.likes %></p>
+
+    </div>
+
+<% }) %>
+
+<br>
+
+<a href="/">
+    <button>Back Home</button>
+</a>
+
+
+</div>

@@ -1,0 +1,112 @@
+<head>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<div class="container">
+
+
+<h1>Mini Social Media App</h1>
+
+<h2>Users</h2>
+
+<% users.forEach(user => { %>
+
+    <div class="user-card">
+
+        <a href="/profile/<%= user.username %>">
+            <b><%= user.username %></b>
+        </a>
+
+        <p>Followers: <%= user.followers %></p>
+
+        <a href="/follow/<%= user._id %>">
+            <button>Follow</button>
+        </a>
+
+    </div>
+
+<% }) %>
+
+<h2>Create Post</h2>
+
+<div class="post-card">
+
+    <form action="/addpost" method="POST">
+
+        <input type="text"
+               name="username"
+               placeholder="Username"
+               required>
+
+        <br><br>
+
+        <textarea name="content"
+                  placeholder="What's on your mind?"
+                  rows="4"
+                  cols="40"
+                  required></textarea>
+
+        <br><br>
+
+        <button type="submit">
+            Post
+        </button>
+
+    </form>
+
+</div>
+
+<h2>Posts</h2>
+
+<% posts.forEach(post => { %>
+
+    <div class="post-card">
+
+        <h3>
+            <a href="/profile/<%= post.username %>">
+                <%= post.username %>
+            </a>
+        </h3>
+
+        <p><%= post.content %></p>
+
+        <p>Likes: <%= post.likes %></p>
+
+        <a href="/like/<%= post._id %>">
+            <button>Like</button>
+        </a>
+
+        <br><br>
+
+        <a href="/comments">
+            <button>Add Comment</button>
+        </a>
+
+        <h4>Comments</h4>
+
+        <% comments.forEach(comment => { %>
+
+            <% if(comment.postId == post._id.toString()) { %>
+
+                <div class="comment">
+
+                    <b><%= comment.username %></b> :
+                    <%= comment.comment %>
+
+                    <br><br>
+
+                    <a href="/deletecomment/<%= comment._id %>">
+                        <button>Delete</button>
+                    </a>
+
+                </div>
+
+            <% } %>
+
+        <% }) %>
+
+    </div>
+
+<% }) %>
+
+</div>
